@@ -43,6 +43,7 @@ or other underlying instruments).
 
   No matter which trade platform you choose to play or trade options, you check the option quote data from their market data GUI. Most platforms show real time option quotes using table format. It’s hard to find option trading opportunities while you are looking at the quote tables. My application provides a user friendly graphic interface to present real time options quotes and options model price curve. From the price curve, you can easily locate the option products that have potential to trade. 
 
-![Figure 1. Option chain from E*TRADE](images/etradeOptionChain.jpg)
-
+![Figure 1. Option chain from E*TRADE](https://github.com/skatergu/stock-option/blob/master/images/etradeOptionChain.jpg) \
+**Figure 1.** Option Chain from #*TRADE \
     
+![Figure 2. AJ option chain](https://github.com/skatergu/stock-option/blob/master/images/smallfitTwoPut.png)
