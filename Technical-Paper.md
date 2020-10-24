@@ -29,4 +29,20 @@ or other underlying instruments).
 
    When the strike price of a call option is above the current price of the stock, the call is not profitable or **out-of-the-money** since an investor is not going to buy a stock at a higher price than the current market price of the stock. When the call option strike price is below the stock’s price, it’s considered **in-the-money**, since the investor can buy the stock for a lower price than in the current market. Put options are the exact opposite. They are considered out-of-the-money when the strike price is below the stock price. Put options are in-the-money when the strike price is above the stock price.
 
+**1.2 Why trade options?**
+
+  Options give you leverage in your investing. An option contract can give you cheaper exposure to a stock than buying shares outright, magnifying both profits and losses if the stock price moves.
+
+  Options can also reduce risk in your overall portfolio. For instance, you can combine buying a put option to sell stock at a specified price with ownership of the shares themselves. That trade, known as a protective put, gives you the upside if the stock price rises but protects you from a portion of the losses if the stock price falls.
+
+  Options can offer a source of portfolio income. By selling options rather than buying them, you're the one to receive the payment for the option. Even if the option goes unexercised, you get to keep that payment as compensation for having assumed the obligation for the contract.
+
+**1.3 Option trading platform**
+
+  There are many good options trading platforms, E*TRADE, TradeStation, TD Ameritrade, Interactive Brokers, Charles Schwab …  Some option trading platforms also provide Options Trading Simulator. Using a simulator to play with options and see what happens when you make certain moves is a good way to get your feet wet in the exciting, dynamic world of options trading. 
+
+  No matter which trade platform you choose to play or trade options, you check the option quote data from their market data GUI. Most platforms show real time option quotes using table format. It’s hard to find option trading opportunities while you are looking at the quote tables. My application provides a user friendly graphic interface to present real time options quotes and options model price curve. From the price curve, you can easily locate the option products that have potential to trade. 
+
+![Figure 1. Option chain from E*TRADE](images/etradeOptionChain.jpg)
+
     
