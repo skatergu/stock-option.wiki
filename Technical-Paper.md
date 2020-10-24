@@ -11,7 +11,7 @@ that have potential to trade.
 
 **Key word:**  Strike price, call / put, Expiration Date, Intrinsic Value, Time Value, Volatility, In the money, Out of the money, At the money
 
-## Introduction
+## 1. Introduction
 Options are contracts that give the buyers the right, but not the obligation, to either buy or sell an amount of some 
 underlying asset at a predetermined price at or before the contract expires. Because of this system, options are considered 
 derivative securities - which means their price is derived from something else (from the value of assets like stocks, 
@@ -44,6 +44,43 @@ or other underlying instruments).
   No matter which trade platform you choose to play or trade options, you check the option quote data from their market data GUI. Most platforms show real time option quotes using table format. It’s hard to find option trading opportunities while you are looking at the quote tables. My application provides a user friendly graphic interface to present real time options quotes and options model price curve. From the price curve, you can easily locate the option products that have potential to trade. 
 
 ![Figure 1. Option chain from E*TRADE](https://github.com/skatergu/stock-option/blob/master/images/etradeOptionChain.jpg) \
-**Figure 1.** Option Chain from #*TRADE \
+**Figure 1.** Option Chain from #*TRADE 
     
-![Figure 2. AJ option chain](https://github.com/skatergu/stock-option/blob/master/images/smallfitTwoPut.png)
+![Figure 2. AJ option chain](https://github.com/skatergu/stock-option/blob/master/images/smallfitTwoPut.png) \
+**Figure 2.** AJ Stock Option Chain with model price curve
+
+## 2. Option Pricing
+    
+There are many factors that can impact the value of an option’s premium and ultimately, the profitability of an options contract. 
+
+### 2.1 Option pricing parameters
+**Current Underlying Stock Price**. When investors buy options, the biggest driver of outcomes is the price movement of the underlying security of stock. Call option buyers of stock options need the underlying stock price to rise, whereas put option buyers need the stock’s price to fall.
+
+**Option Strike Price** is the price at which an underlying stock can be bought or sold when it is exercised. A buyer of an equity call option would want the underlying stock price to be higher than the strike price of the option by expiry. On the other hand, a buyer of a put option would want the underlying stock price to be below the put option strike price by the contract’s expiry.
+
+**Intrinsic Value** is one of the key drivers for an option’s premium. Intrinsic value is the value of any given option would have if it were exercised today. 
+
+	Call Option Intrinsic Value = USC - CS
+	Where :
+	USC = Underlying Stock’s Current Price
+	CS = Call Strike Price
+	
+	Put Option Intrinsic Value = PS - USC
+	Where:
+	PS = Put Strike Price
+
+**Time Value.** The time remaining until an option’s expiration has a monetary value associated with it. The more that remains before the option’s expiry, the more time value is embedded in the option’s premium. 
+
+		Time value = Option Price - Intrinsic Value
+
+**Volatility of the stock price**. Volatility is the standard deviation of the return on the stock in a short time. As volatility increases, the chance that the stock will do very well or very poorly increases, so the owner of the call or put benefits.
+
+**The risk-free interest rate.** As interest rates in the economy increase, the expected growth rate of the stock price  tends to increase. The risk-free rate of return refers to the theoretical rate of return of an investment with zero risk.
+
+Examples of How Options Are Priced
+
+![priceing](https://github.com/skatergu/stock-option/blob/master/images/pricing.png) \
+
+
+
+
