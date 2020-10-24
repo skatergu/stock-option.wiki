@@ -1,7 +1,5 @@
 # Stock Options Pricing Model and Implementation
 
-September 20, 2020
-
 ## Abstract
 Options are derivative products because its value is “derived” from that of the underlying stock. Hundreds of option products 
 can be derived from one underlying stock. Most finance or trading platforms are using table format to show real time option quotes. 
